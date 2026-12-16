@@ -1,2 +1,3 @@
 FreeRTOS/
 .DS_Store
+.venv
